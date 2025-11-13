@@ -1,0 +1,18 @@
+{
+  "name": "로또 예측기",
+  "short_name": "로또예측",
+  "description": "한국 로또 데이터를 기반으로 통계와 예측 번호를 제공하는 웹 앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
